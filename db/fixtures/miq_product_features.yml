@@ -4516,6 +4516,10 @@
       :description: Access Kube Exec Console for Container Group
       :feature_type: control
       :identifier: container_group_kube_exec_console
+    - :name: View Logs                          
+      :description: View Logs of this Pod       
+      :feature_type: control                    
+      :identifier: container_group_logs 
 # ContainerNode
 - :name: Nodes
   :description: Everything under Container Nodes
